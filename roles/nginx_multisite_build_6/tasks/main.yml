@@ -1,0 +1,26 @@
+---
+- name: Include install tasks
+  ansible.builtin.import_tasks: install.yml
+  tags:
+    - nginx
+    - install
+- name: Include configuration tasks
+  ansible.builtin.import_tasks: config.yml
+  tags:
+    - nginx
+    - config
+- name: Include SSL tasks
+  ansible.builtin.import_tasks: ssl.yml
+  tags:
+    - nginx
+    - ssl
+- name: Include site configuration tasks
+  ansible.builtin.import_tasks: sites.yml
+  tags:
+    - nginx
+    - sites
+- name: Include security tasks
+  ansible.builtin.import_tasks: security.yml
+  tags:
+    - nginx
+    - security

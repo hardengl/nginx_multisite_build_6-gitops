@@ -1,0 +1,7 @@
+---
+- name: Run nginx_multisite_build_6
+  hosts: all
+
+
+  roles:
+    - nginx_multisite_build_6
